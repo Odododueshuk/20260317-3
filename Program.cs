@@ -9,6 +9,9 @@
             std1.Mid = 50;
 
             Console.WriteLine(std1.MyMid);
+
+            std1.CurremtPrice = 99;
+            Console.WriteLine(std1.CurremtPrice);
         }
     }
 }

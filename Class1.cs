@@ -15,4 +15,5 @@ public class Test
 			Mid = value;
         }
 	}
+	public decimal CurremtPrice { get; set; }
 }
