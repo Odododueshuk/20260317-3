@@ -2,9 +2,10 @@
 
 public class Test
 {
-	public int Mid;
+	private int Mid;
+    private int Final; 
 
-	public int MyMid
+    public int MyMid
 	{
 		get
 		{
@@ -12,8 +13,32 @@ public class Test
 		}
 		set
 		{
-			Mid = value;
+			if (value < 0 || value > 100)
+			{
+				Mid = 0;
+			}
+			else
+			{
+				Mid = value;
+			}
         }
 	}
-	public decimal CurremtPrice { get; set; }
+    public int MyFinal
+    {
+        get
+        {
+            return Final;
+        }
+        set
+        {
+            if (value < 0 || value > 100)
+            {
+                Final = 0;
+            }
+            else
+            {
+                Final = value;
+            }
+        }
+    }
 }

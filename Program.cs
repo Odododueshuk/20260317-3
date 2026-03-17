@@ -6,12 +6,11 @@
         {
             Test std1 = new Test();
 
-            std1.Mid = 50;
+            std1.MyMid = 101;
+            std1.MyFinal = -1;
 
-            Console.WriteLine(std1.MyMid);
-
-            std1.CurremtPrice = 99;
-            Console.WriteLine(std1.CurremtPrice);
+            Console.WriteLine("期中考"+std1.MyMid.ToString());
+            Console.WriteLine("期末考"+std1.MyFinal.ToString());
         }
     }
 }
